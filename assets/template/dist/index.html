@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f20">
+<title>课程学习站</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="course.js"></script>
+<script defer src="core.js"></script>
+<script defer src="marked.js"></script>
+<script defer src="katex.js"></script>
+<script defer src="turndown.js"></script>
+<script defer src="turndown-plugin-gfm.js"></script>
+<script defer src="markdown.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body><a class="skip" href="#main">跳到正文</a>
+<header class="top"><a class="brand" href="#home"><span class="site-mark" aria-hidden="true">学</span><span id="brand-name">课程学习站</span></a><nav aria-label="主要功能"><a href="#home">学习首页</a><a href="#practice">章节练习</a><a href="#review">错题复测</a><a href="#records">学习记录</a></nav><button class="mobilemenu secondary" id="menubtn" aria-controls="sidebar" aria-expanded="false">目录</button></header>
+<div class="layout"><aside id="sidebar"><label for="search">查找知识点</label><input id="search" type="search" placeholder="输入概念或关键词" autocomplete="off"><div id="searchresults" aria-live="polite"></div><nav id="chapters" aria-label="章节目录"></nav><div class="asidefoot">先理解每个知识点<br>再闭卷检查能否独立作答</div><a href="#coverage">材料覆盖与勘误</a></aside><main id="main" tabindex="-1"></main></div><dialog id="notebook-dialog" aria-labelledby="notebook-title"><div class="notebook-heading"><button type="button" id="notebook-close" data-action="close-notes" class="secondary notebook-close" aria-label="关闭记事本" title="关闭记事本">×</button><h2 id="notebook-title">本章记事本</h2><button type="button" data-action="close-notes" class="secondary">关闭并返回</button></div><p id="notebook-save-status" role="status"></p><div id="notebook-editor"></div><p class="notice">与章节目录中的记事本共用同一份笔记，输入后自动保存。关闭后回到原页面。</p></dialog><dialog id="reference-dialog" aria-labelledby="reference-title">
+<form id="reference-form">
+<h2 id="reference-title">更改参考答案</h2>
+<label for="reference-text" class="small">你的参考答案</label>
+<textarea id="reference-text" spellcheck="false" required></textarea>
+<p class="notice">保存后，这道题会显示你的参考答案。原始作答、零基础解析和自动判分规则保持原样。</p>
+<p id="reference-error" class="notice" role="status"></p>
+<div class="actions"><button type="submit" value="save">保存参考答案</button><button type="submit" value="reset" class="secondary" formnovalidate>恢复站内原版</button><button type="button" data-action="cancel-reference" class="secondary">取消</button></div>
+</form>
+</dialog><div id="toast" role="status" aria-live="polite"></div><noscript>请开启浏览器JavaScript以阅读讲解和保存学习记录。</noscript><input id="importfile" type="file" accept="application/json,text/plain,.json,.txt" hidden></body></html>

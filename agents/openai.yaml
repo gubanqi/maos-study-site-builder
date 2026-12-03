@@ -1,0 +1,4 @@
+interface:
+  display_name: "mao's-study-site-builder"
+  short_description: "把课程课件、笔记和习题生成可在本机运行的学科学习站，包含讲解、练习、记事本和验收报告。"
+  default_prompt: "$maos-study-site-builder 用附件生成「课程名称」学习站。"
